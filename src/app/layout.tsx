@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   applicationName: SITE_NAME,
   openGraph: { siteName: SITE_NAME, type: 'website' },
+  verification: {
+    google: 'k5Shol8fu6JfRLQRSKHrm4_vUFRmzDkwR5_q9JEaxak',
+  },
 };
 
 export const viewport: Viewport = { themeColor: '#09090b' };
